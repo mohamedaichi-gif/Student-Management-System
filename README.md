@@ -1,4 +1,4 @@
 Student Management System
 Project Status: Initial
 This project manages student records.
-Developed by: Team01
+Developed by: TeamG0306
